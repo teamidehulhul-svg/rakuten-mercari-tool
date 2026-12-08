@@ -1,0 +1,148 @@
+{
+  "main_sha": "580e4f700c7534d0e62ff9d644dcec0ca55ee8fa",
+  "production": {
+    "id": "dpl_8AzZ3BF18dsB8EUdAXAtpVsTZZre",
+    "name": "rakuten-mercari-tool",
+    "url": "rakuten-mercari-tool-h12mjqqyz-teamidehulhul-2836s-projects.vercel.app",
+    "type": "LAMBDAS",
+    "state": "READY",
+    "createdAt": 1793354353589,
+    "creator": {
+      "uid": "hxix0MpmFLlBU9tPjQspuDjI",
+      "username": "teamidehulhul-2836"
+    },
+    "project": {
+      "id": "prj_tVZIkXfysY8VozeZtp0ePaOQXp59",
+      "name": "rakuten-mercari-tool",
+      "framework": "nextjs"
+    },
+    "meta": {
+      "githubCommitRef": "main",
+      "githubCommitSha": "580e4f700c7534d0e62ff9d644dcec0ca55ee8fa",
+      "githubCommitMessage": "fix(security): patch Next.js 16.4.3 and React 19.2.9 (#1)\n\n* fix(security): update Next.js React and eslint configuration to patched releases\n\n* fix(security): lock patched dependencies and npm audit fixes",
+      "githubRepo": "rakuten-mercari-tool",
+      "githubOrg": "teamidehulhul-svg"
+    },
+    "alias": [
+      "rakuten-mercari-tool.vercel.app",
+      "rakuten-mercari-tool-teamidehulhul-2836s-projects.vercel.app",
+      "rakuten-mercari-tool-git-main-teamidehulhul-2836s-projects.vercel.app"
+    ],
+    "target": "production",
+    "regions": [
+      "iad1"
+    ],
+    "buildingAt": 1793354408397,
+    "ready": 1793354444608,
+    "readyState": "READY",
+    "source": "git",
+    "aliasError": null
+  },
+  "open_prs": [],
+  "branches": [
+    {
+      "name": "backup-before-additional-description-translation",
+      "commit": {
+        "sha": "8753e49af1e003d9f77886d3b30f50bda8f12870",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/8753e49af1e003d9f77886d3b30f50bda8f12870"
+      },
+      "protected": false
+    },
+    {
+      "name": "backup-before-auto-translation",
+      "commit": {
+        "sha": "cdee7c5b3a44d97e3c5557f9007ffa12310fb9ec",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/cdee7c5b3a44d97e3c5557f9007ffa12310fb9ec"
+      },
+      "protected": false
+    },
+    {
+      "name": "backup-before-calculator-sales-channels",
+      "commit": {
+        "sha": "688c08ac0acc0f266cb591422f7ef56e464e79b5",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/688c08ac0acc0f266cb591422f7ef56e464e79b5"
+      },
+      "protected": false
+    },
+    {
+      "name": "backup-before-camera-controls",
+      "commit": {
+        "sha": "0ae0cc8a91b2f6049f16c3aa9af3c757e798a323",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/0ae0cc8a91b2f6049f16c3aa9af3c757e798a323"
+      },
+      "protected": false
+    },
+    {
+      "name": "backup-before-home-dashboard",
+      "commit": {
+        "sha": "4d384b710970ee8643ef2253b7abe19f10bf3966",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/4d384b710970ee8643ef2253b7abe19f10bf3966"
+      },
+      "protected": false
+    },
+    {
+      "name": "backup-before-listing-support",
+      "commit": {
+        "sha": "f5b4137e583bab08f17decc2b9e2714ae654b2fa",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/f5b4137e583bab08f17decc2b9e2714ae654b2fa"
+      },
+      "protected": false
+    },
+    {
+      "name": "backup-before-lowest-price-flow",
+      "commit": {
+        "sha": "676e1029cbb011e62f7c1068cb3ab2b8afdc6027",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/676e1029cbb011e62f7c1068cb3ab2b8afdc6027"
+      },
+      "protected": false
+    },
+    {
+      "name": "backup-before-sales-route-switch",
+      "commit": {
+        "sha": "593740ce9a3b153d7ac2f8ee150048f6fa10172f",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/593740ce9a3b153d7ac2f8ee150048f6fa10172f"
+      },
+      "protected": false
+    },
+    {
+      "name": "backup-before-semi-auto-listing",
+      "commit": {
+        "sha": "0ea6406f32f6219cdfe83a3bd304f301c2ff7f1c",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/0ea6406f32f6219cdfe83a3bd304f301c2ff7f1c"
+      },
+      "protected": false
+    },
+    {
+      "name": "feature/mercari-sold-price-sort",
+      "commit": {
+        "sha": "f984819e4b68538277269269be1daa03420655b3",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/f984819e4b68538277269269be1daa03420655b3"
+      },
+      "protected": false
+    },
+    {
+      "name": "feature/multiple-search-candidates",
+      "commit": {
+        "sha": "d198a2d7421df8fb1e67813dba0ec4bc726cb84a",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/d198a2d7421df8fb1e67813dba0ec4bc726cb84a"
+      },
+      "protected": false
+    },
+    {
+      "name": "main",
+      "commit": {
+        "sha": "580e4f700c7534d0e62ff9d644dcec0ca55ee8fa",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/580e4f700c7534d0e62ff9d644dcec0ca55ee8fa"
+      },
+      "protected": false
+    },
+    {
+      "name": "security/nextjs-oct2026-patch",
+      "commit": {
+        "sha": "cf55a1612a68bf3875aa9a61fe15228dbce3ed1d",
+        "url": "https://api.github.com/repos/teamidehulhul-svg/rakuten-mercari-tool/commits/cf55a1612a68bf3875aa9a61fe15228dbce3ed1d"
+      },
+      "protected": false
+    }
+  ]
+}
