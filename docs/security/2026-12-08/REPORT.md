@@ -489,3 +489,10 @@ baseline.jsonのproduction.idへVercelのInstant Rollbackを実施。既存DBを
 - https://github.com/advisories/GHSA-7mvr-c777-76hp
 - https://nodejs.org/en/blog/vulnerability/december-2026-security-releases
 - https://nodejs.org/en/about/previous-releases
+
+## 追加検証と本番反映の保留
+- Vercelプレビューはビルド成功（READY）。本番・mainは未変更。
+- 保護付きプレビューのブラウザ操作用一時共有リンクは、自動承認審査が外部アクセス可能性を理由に拒否。明示承認を依頼中。プレビュー操作確認前の本番反映は保留。
+- NVD直接参照のHTTP 403、実認証済み外部API、iPhone実機・PWAインストール/通知・カメラは未確認。
+- ESLint 9.39.5にはサポート終了の警告がある。既知脆弱性は0件だが、Next.js/ESLint 10への移行を別途行う。
+- 全エリア/主要メニュー、390px/1280px、Chromium/WebKit、PWA manifestのローカル回帰検証に合格。実API呼び出しや実機カメラの成功保証ではない。
