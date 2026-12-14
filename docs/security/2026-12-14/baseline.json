@@ -1,0 +1,50 @@
+{
+  "observed": "2026-12-14",
+  "main": "580e4f700c7534d0e62ff9d644dcec0ca55ee8fa",
+  "production": {
+    "id": "dpl_8AzZ3BF18dsB8EUdAXAtpVsTZZre",
+    "name": "rakuten-mercari-tool",
+    "url": "rakuten-mercari-tool-h12mjqqyz-teamidehulhul-2836s-projects.vercel.app",
+    "type": "LAMBDAS",
+    "state": "READY",
+    "createdAt": 1793354353589,
+    "creator": {
+      "uid": "hxix0MpmFLlBU9tPjQspuDjI",
+      "username": "teamidehulhul-2836"
+    },
+    "project": {
+      "id": "prj_tVZIkXfysY8VozeZtp0ePaOQXp59",
+      "name": "rakuten-mercari-tool",
+      "framework": "nextjs"
+    },
+    "meta": {
+      "githubCommitRef": "main",
+      "githubCommitSha": "580e4f700c7534d0e62ff9d644dcec0ca55ee8fa",
+      "githubCommitMessage": "fix(security): patch Next.js 16.4.3 and React 19.2.9 (#1)\n\n* fix(security): update Next.js React and eslint configuration to patched releases\n\n* fix(security): lock patched dependencies and npm audit fixes",
+      "githubRepo": "rakuten-mercari-tool",
+      "githubOrg": "teamidehulhul-svg"
+    },
+    "alias": [
+      "rakuten-mercari-tool.vercel.app",
+      "rakuten-mercari-tool-teamidehulhul-2836s-projects.vercel.app",
+      "rakuten-mercari-tool-git-main-teamidehulhul-2836s-projects.vercel.app"
+    ],
+    "target": "production",
+    "regions": [
+      "iad1"
+    ],
+    "buildingAt": 1793354408397,
+    "ready": 1793354444608,
+    "readyState": "READY",
+    "source": "git",
+    "aliasError": null
+  },
+  "open_prs": [
+    {
+      "number": 2,
+      "title": "セキュリティ修正と依存監査（2026-12-08）",
+      "head": "security/dependency-audit-20261208",
+      "sha": "8110e5d7ae4abff149054f742880b5f7c283a1e9"
+    }
+  ]
+}
