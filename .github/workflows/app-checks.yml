@@ -18,3 +18,11 @@ jobs:
       - run: npm run typecheck
       - run: npm run lint
       - run: npm run build
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Verify isolated browser navigation and profit calculations
+        run: |
+          npm run start -- --hostname 127.0.0.1 --port 3027 > /tmp/app-test.log 2>&1 &
+          app_pid=$!
+          trap 'kill "$app_pid" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 30); do curl -fsS http://127.0.0.1:3027 > /dev/null && break; sleep 1; done
+          npm run test:browser

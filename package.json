@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
-    "prebuild": "node scripts/check-node.cjs"
+    "prebuild": "node scripts/check-node.cjs",
+    "test:browser": "node tests/security-smoke.mjs"
   },
   "dependencies": {
     "@zxing/browser": "^0.2.1",
@@ -23,6 +24,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.5",
+    "playwright": "1.66.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   },
