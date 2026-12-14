@@ -21,3 +21,17 @@
 - https://nextjs.org/support-policy （15は2027-01-31終了）
 
 詳細なテスト結果・実行バージョンは最終報告へ追記する。
+
+## 最終確認（2026-12-14）
+- [完了] 3件のセキュリティPRのGitHub CI（ビルド/テスト/監査）が成功。VercelプレビューもREADY。
+- [完了] Vercelビルドログで3アプリとも実Node.js v24.24.0を確認。ローカルサーバー起動も同版。
+- [確認不可] Vercel関数の実行パッチは、保護付きプレビューへの認証がなく呼出し未実施。runtimeログの直近15分検索は該当なし。空ログを安全稼働の証拠としない。本番の実Node patchも未確認。
+- [未完了] 一時共有リンクの明示承認は未受領。Cloud BrowserでもVercelログイン画面となり、資格入力前に停止。所有者のログインまたは共有許可が必要。
+- [未完了] mainへのマージ/本番反映は未実施。必要なプレビュー・runtime確認前に強行しない。
+- [確認不可] Dependabot alertsは無効。有効化APIはResource not accessible by integration (403)。所有者がSettings → Code securityで有効化する必要がある。
+- [完了] Dependabot/定期監査の設定ファイルをPRへ追加。[未完了] default branchでの定期運用はマージ後。自動マージ・自動本番反映は追加していない。
+- [確認不可] NVDはHTTP403。GHSA・Node公式の修正情報を参照。
+- [未完了] Next.js16移行は農園 #7/アニメ #26 のDraft。型・既存Nodeテスト・buildは合格、Lintは農園13/アニメ38エラー。新Hooks検査の既存コード課題を無効化せず保留。15系の安全な修正を妨げない。
+- [対象外] 未マージのGoogle Sheets連携PR/Drive保管室PRを今回追加・マージしない。[確認不可] 実Supabase/Drive/SwitchBot/楽天/eBay/APIキー依存の本番連携、iPhone実機カメラ・PWA通知。
+- [完了] 既存UI・作品・素材・DB・Drive保存データ・認証方式・課金設定は変更していない。
+- [完了] クリーンインストール、型検査、lint、本番build、GitHub CIが成功。
