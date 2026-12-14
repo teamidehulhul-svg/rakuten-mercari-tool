@@ -35,3 +35,5 @@
 - [対象外] 未マージのGoogle Sheets連携PR/Drive保管室PRを今回追加・マージしない。[確認不可] 実Supabase/Drive/SwitchBot/楽天/eBay/APIキー依存の本番連携、iPhone実機カメラ・PWA通知。
 - [完了] 既存UI・作品・素材・DB・Drive保存データ・認証方式・課金設定は変更していない。
 - [完了] クリーンインストール、型検査、lint、本番build、GitHub CIが成功。
+
+- [完了] せどりに隔離ブラウザ回帰を新規追加。Chromium/WebKit各390/1280pxで主要メニュー、メルカリ10%/Yahoo5%手数料と利益を検証。公開リポジトリの既存App checksへ組み込み。最新CI再実行の結果は別途確認する。

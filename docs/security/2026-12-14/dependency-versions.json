@@ -1479,6 +1479,14 @@
     "before": "2.3.2",
     "after": "2.3.2"
   },
+  "node_modules/playwright": {
+    "before": null,
+    "after": "1.66.0"
+  },
+  "node_modules/playwright-core": {
+    "before": null,
+    "after": "1.66.0"
+  },
   "node_modules/possible-typed-array-names": {
     "before": "1.1.0",
     "after": "1.1.0"
